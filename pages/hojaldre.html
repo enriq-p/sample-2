@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Hojaldre - Panadería (Nombre)</title>
+	<link rel="stylesheet" href="../css/index.css">
+	<link rel="stylesheet" href="../css/grid.css">
+	<link rel="stylesheet" href="../css/work.css">
+</head>
+<body>
+	
+	<section class="inline">
+		<button onclick="redirect('../productos.html')">← Atrás</button>
+		<div class="center">
+			<img src="../img/puff-pastry.jpg" alt="">
+			<div class="span">
+				<h1>Hojaldre</h1>
+				<p>$6.00 USD</p>
+			</div>
+			<p class="desc">Estos hojaldres hechos de múltiples capas delicadas y cerezas en el centro le dan un sabor espectacular y único</p>
+		</div>
+	</section>
+	<script>
+		function redirect(addr)
+		{
+			console.log(addr);
+			window.location.href = addr;
+		}
+	</script>
+</body>
+</html>
